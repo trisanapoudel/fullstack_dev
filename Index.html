@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trisana Poudel - My Blog</title>
+
+    <!-- Bootstrap CSS (my bootstrap.css file) -->
+    <link rel="stylesheet" href="bootstrap.css">
+
+    <!-- My own custom styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ======= NAVIGATION ======= -->
+    <nav class="navbar">
+        <div class="nav-inner">
+            <span class="nav-logo">Trisana Poudel</span>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#posts">Blog</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" onclick="toggleMenu()">&#9776; Menu</button>
+        </div>
+    </nav>
+
+    <!-- Mobile dropdown menu (shown when hamburger is clicked) -->
+    <div class="mobile-nav" id="mobileNavMenu">
+        <ul>
+            <li><a href="#home" onclick="toggleMenu()">Home</a></li>
+            <li><a href="#about" onclick="toggleMenu()">About</a></li>
+            <li><a href="#posts" onclick="toggleMenu()">Blog</a></li>
+            <li><a href="#skills" onclick="toggleMenu()">Skills</a></li>
+            <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- ======= HERO / HOME ======= -->
+    <section id="home" class="hero">
+        <h1>Hi, I'm Trisana Poudel</h1>
+        <p>BSc IT Student &mdash; University of Sunderland</p>
+        <p> Exploring technologies, building projects and sharing my learning journey in IT and web development.</p>
+        <div class="hero-buttons">
+            <a href="#posts" class="btn-green">Read My Blog</a>
+            <a href="#contact" class="btn-white">Contact Me</a>
+        </div>
+    </section>
+
+    <!-- ======= ABOUT ======= -->
+    <section id="about" class="section">
+        <h2 class="section-heading">About Me</h2>
+
+        <div class="about-wrapper">
+            <!-- Profile picture -->
+            <div class="profile-pic">
+                <img src="image.png" alt="Profile picture">
+            </div>
+
+            <div class="about-text">
+                <p>Hello! My name is Trisana Poudel. I am currently studing BSc Information Technology student at the University of Sunderland with strong interest in Python programming and Artificial Intiligence. I enjoy learning new technology and building project that solve real-world problems. I started this blog to document everything I am learning throughout my course.</p>
+                <p>I enjoy front-end web development and I find building websites very fun. I am currently learning and targeting a succesful carrer path as a junior full-stack developer and pratical understanding of web development technology incliudng HTML, CSS, JavaScript and Bootstrap as part of my Full-Stack module.</p>
+                <p>Outside of studies I like reading articles and experimenting with small coding projects on my own. Attending university events can improves communication skills. Student should also distribute time for the leisure activities such as reading , listening music, or engaging with the educational content.</p>
+
+                <table class="about-table">
+                    <tr><td><strong>Name</strong></td><td>Trisana Poudel</td></tr>
+                    <tr><td><strong>University</strong></td><td>University of Sunderland</td></tr>
+                    <tr><td><strong>Degree</strong></td><td>BSc Information Technology</td></tr>
+                    <tr><td><strong>From</strong></td><td>Nepal</td></tr>
+                    <tr><td><strong>Interest</strong></td><td>Web Development, UI Design and Python</td></tr>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======= BLOG POSTS ======= -->
+    <section id="posts" class="section grey-bg">
+        <h2 class="section-heading">My Blog Posts</h2>
+        <p class="section-sub">Blog focused on my personal learning process in IT, coding projects and during my studies.</p>
+
+        <!-- Filter buttons -->
+        <div class="filters">
+            <button class="filter active" onclick="filterPosts('all', this)">All</button>
+            <button class="filter" onclick="filterPosts('webdev', this)">Web Dev</button>
+            <button class="filter" onclick="filterPosts('university', this)">University</button>
+            <button class="filter" onclick="filterPosts('tips', this)">Study Tips</button>
+        </div>
+
+        <!-- Cards -->
+        <div class="cards-row" id="cardsRow">
+
+            <div class="card" data-cat="webdev">
+                <div class="card-header html-color">HTML5</div>
+                <div class="card-content">
+                    <span class="badge green">Web Dev</span>
+                    <h3>Learning HTML for the First Time</h3>
+                    <p>When I first started learning HTML, it felt both exciting and a little bit confusing. I had no idea what a tag was. At the beginning, i started learning basics of an HTML document and how to build web pages with headings, paragraphs, images, and links .This post is about my experience starting from zero and making my first webpage.</p>
+                    <div class="card-bottom">
+                        <span>May 2025</span>
+                        <a href="#">Read more</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card" data-cat="webdev">
+                <div class="card-header css-color">CSS3</div>
+                <div class="card-content">
+                    <span class="badge green">Web Dev</span>
+                    <h3>Making Pages Look Better with CSS</h3>
+                    <p>I always thought CSS was easy but it really surprised me. Well structures CSS is very readaable and assists easier orientation for the resources. Making pages look better with CSS that helps to increased my creativity and strengthened my interest in web development .Here is what I learnt about selectors, colors, layout, borders and the box model.</p>
+                    <div class="card-bottom">
+                        <span>June 2025</span>
+                        <a href="#">Read more</a>
+                    </div>
+                </div>
+            </div>
+ 
+            <div class="card" data-cat="webdev">
+                <div class="card-header js-color">JavaScript</div>
+                <div class="card-content">
+                    <span class="badge green">Web Dev</span>
+                    <h3>Writing My First JavaScript Function</h3>
+                    <p>My first JavaScript program changed text on a button click. This represents a small but meaningful achievement in my learning journey. It felt like magic! At first, understanding the syntax and how functions work was hard, with practice I was able to create simple functions and see them work on a webpage. In this post I explain how I did it step by step.</p>
+                    <div class="card-bottom">
+                        <span>July 2025</span>
+                        <a href="#">Read more</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card" data-cat="webdev">
+                <div class="card-header bs-color">Bootstrap</div>
+                <div class="card-content">
+                    <span class="badge green">Web Dev</span>
+                    <h3>Why I Started Using Bootstrap</h3>
+                    <p>Bootstrap made it so much easier to build layouts that look good on mobile. It helps students to know the concept of responsive web design by the grif system. By using bootstrap, I can sketch buttons, forms, and layouts with less code and upgrade the overall appearance of websites. I no longer need to manually write all the responsive CSS by hand.</p>
+                    <div class="card-bottom">
+                        <span>August 2025</span>
+                        <a href="#">Read more</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card" data-cat="university">
+                <div class="card-header uni-color">Uni Life</div>
+                <div class="card-content">
+                    <span class="badge blue">University</span>
+                    <h3>My First Weeks at University of Sunderland</h3>
+                    <p>I felt a little nervous at first but I had settled quickly because i was given a warm welcome by the university staff, seniors and my course mates. Starting university was exciting. Everything felt new, from exploring to the university learning environment. It has given me the chance to gain knowledge and start working towards my future career goals. This post is about how I made friends and got used to studying in the UK.</p>
+                    <div class="card-bottom">
+                        <span>September 2025</span>
+                        <a href="#">Read more</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card" data-cat="tips">
+                <div class="card-header tips-color">Tips</div>
+                <div class="card-content">
+                    <span class="badge orange">Study Tips</span>
+                    <h3>How I Manage My Study Schedule</h3>
+                    <p>Balancing lectures, assignments and personal life is difficult. Studying a little every day helps me to understand the subject better and it's less stressful before assingments. Practical coding, revision and frequent breaks is necessary for successful learning in this field. Here is the simple schedule system I use to stay on top of everything.</p>
+                    <div class="card-bottom">
+                        <span>October 2025</span>
+                        <a href="#">Read more</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <p id="noPostsMsg" style="display:none; text-align:center; color:#999; margin-top:20px;">No posts in this category yet.</p>
+    </section>
+
+    <!-- ======= SKILLS ======= -->
+    <section id="skills" class="section">
+        <h2 class="section-heading">My Skills</h2>
+        <p class="section-sub">Technologies I have learnt so far in my BSc IT course.</p>
+
+        <div class="skills-box">
+
+            <div class="skill-item">
+                <div class="skill-top"><span>HTML</span><span>85%</span></div>
+                <div class="bar"><div class="bar-fill" data-w="85"></div></div>
+            </div>
+
+            <div class="skill-item">
+                <div class="skill-top"><span>CSS</span><span>75%</span></div>
+                <div class="bar"><div class="bar-fill" data-w="75"></div></div>
+            </div>
+
+            <div class="skill-item">
+                <div class="skill-top"><span>JavaScript</span><span>65%</span></div>
+                <div class="bar"><div class="bar-fill" data-w="65"></div></div>
+            </div>
+
+            <div class="skill-item">
+                <div class="skill-top"><span>Bootstrap</span><span>70%</span></div>
+                <div class="bar"><div class="bar-fill" data-w="70"></div></div>
+            </div>
+
+            <div class="skill-item">
+                <div class="skill-top"><span>Python</span><span>55%</span></div>
+                <div class="bar"><div class="bar-fill" data-w="55"></div></div>
+            </div>
+
+            <div class="skill-item">
+                <div class="skill-top"><span>SQL</span><span>60%</span></div>
+                <div class="bar"><div class="bar-fill" data-w="60"></div></div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ======= CONTACT ======= -->
+    <section id="contact" class="section grey-bg">
+        <h2 class="section-heading">Contact Me</h2>
+        <p class="section-sub">Have a question? Send me a message below.</p>
+
+        <div class="form-box">
+            <div class="form-group">
+                <label>Your Name</label>
+                <input type="text" id="inputName" placeholder="e.g. John Smith">
+                <span class="err" id="errName">Please enter your name.</span>
+            </div>
+
+            <div class="form-group">
+                <label>Email Address</label>
+                <input type="email" id="inputEmail" placeholder="e.g. john@email.com">
+                <span class="err" id="errEmail">Please enter a valid email address.</span>
+            </div>
+
+            <div class="form-group">
+                <label>Message</label>
+                <textarea id="inputMessage" rows="5" placeholder="Write your message here..."></textarea>
+                <span class="err" id="errMessage">Please write a message.</span>
+            </div>
+
+            <button onclick="sendMessage()" class="submit-btn">Send Message</button>
+
+            <div id="successBox" class="success-box" style="display:none;">
+                &#10003; Thank you! Your message has been sent successfully.
+            </div>
+        </div>
+    </section>
+
+    <!-- ======= FOOTER ======= -->
+    <footer class="footer">
+        <p>Trisana Poudel </p>
+        <p>&copy; 2025 Trisana Poudel. All rights reserved.</p>
+    </footer>
+
+    <!-- Back to top button -->
+    <button id="topBtn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">&#8679; Top</button>
+
+    <!-- My JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
